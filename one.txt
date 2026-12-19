@@ -2,7 +2,7 @@
     "name": "🥊ศึกมวย ONE🥊",
     "author": " non273 ",
     "image": "https://img2.pic.in.th/ONE_Championship_company_logo.jpg",
-    "url": "https://tinyurl.com/oneth9",
+    "url": "https://raw.githubusercontent.com/TumUzi40/linku3u8./refs/heads/main/one.txt",
     "groups": [
         {
           "name": "🥊ศึกมวย ONE🥊",
